@@ -1,0 +1,140 @@
+/* === CHEGARALAR VA RANG KLASSLARI === */
+.bordered {
+    border: 2px solid;
+    padding: 10px;
+}
+
+.bor-black {
+    border-color: black;
+}
+
+.bor-red {
+    border-color: red;
+}
+
+.bor-green {
+    border-color: green;
+}
+
+/* Chegara radiuslari */
+.bor-rad10 {
+    border-radius: 10px;
+}
+
+.bor-rad25 {
+    border-radius: 25px;
+}
+
+/* Faqat chap tomonda chegara */
+.bord-left {
+    border-left: 4px solid;
+}
+
+/* === ORQA FON RANGLARI === */
+.bg-deepskyblue {
+    background-color: deepskyblue;
+}
+
+.bg-azure {
+    background-color: azure;
+}
+
+/* === SOYA EFFEKTLARI === */
+
+/* Matn soyasi */
+.text-back-black-shad {
+    text-shadow: 2px 2px 5px black;
+}
+
+.text-blue-bot-left-shad {
+    text-shadow: -3px 3px 5px blue;
+}
+
+.text-green-top-right-shad {
+    text-shadow: 3px -3px 5px yellow;
+}
+
+/* Blok (box) soyasi */
+.box-back-black-shad {
+    box-shadow: 4px 4px 10px black;
+}
+
+.box-green-top-left-shad {
+    box-shadow: -4px -4px 10px green;
+}
+
+.box-blue-bot-right-shad {
+    box-shadow: 4px 4px 10px blue;
+}
+
+.box-back-silver-shad {
+    box-shadow: 0 4px 15px silver;
+}
+
+/* === ANIMATSIYALAR === */
+.square {
+    width: 200px;
+    height: 200px;
+}
+
+.anim-move {
+    transition: transform 1s;
+}
+.anim-move:active {
+    transform: translateX(150px);
+}
+
+.anim-spin {
+    transition: transform 1s;
+}
+.anim-spin:active {
+    transform: rotate(360deg);
+}
+
+.anim-chamelion {
+    transition: background-color 0.5s;
+}
+.anim-chamelion:hover {
+    background-color: gold;
+}
+
+.anim-all {
+    transition: all 0.5s;
+}
+.anim-all:hover {
+    transform: rotate(10deg) scale(1.05);
+    background-color: lightgreen;
+}
+
+/* === KARTOCHKA DIZAYNI === */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.card_head {
+    background-color: #ccc;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.card_body {
+    padding: 10px;
+}
+
+/* === FLEXBOX EKRAN BO‘LINISHI === */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.box-1 {
+    flex: 1 1 200px;
+}
+
+.box-2 {
+    flex: 2 1 400px;
+}
